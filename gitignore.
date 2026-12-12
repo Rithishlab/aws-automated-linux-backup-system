@@ -1,0 +1,17 @@
+# AWS credentials and local settings
+.aws/
+.env
+.env.*
+
+# Private SSH keys
+*.pem
+
+# Backup archives
+*.tar
+*.tar.gz
+*.tgz
+*.zip
+backups/
+
+# Log files
+*.log
